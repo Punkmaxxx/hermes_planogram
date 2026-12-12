@@ -1,0 +1,3 @@
+code,verdict,reason
+AHM020,reject,offered 074333501237 = pancake/waffle mix; row is bread flour
+W342,reject,offered 042563018771 = 12-pack case barcode; row is individual; W152 also carries this code and is suspect

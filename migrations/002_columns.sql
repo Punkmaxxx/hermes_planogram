@@ -1,0 +1,3 @@
+ALTER TABLE proposalrow ADD COLUMN applied_at VARCHAR;
+ALTER TABLE product ADD COLUMN format VARCHAR NOT NULL DEFAULT '';
+ALTER TABLE product ADD COLUMN source_url VARCHAR;
