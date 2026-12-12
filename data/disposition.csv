@@ -1,0 +1,96 @@
+code,action,new_brand,new_category,new_upc,reason,source
+HUM007,rebrand,Humble Brands,Personal Care,,Humble Brands Mountain Lavender deodorant 2.5oz; humblebrands.com + Walmart + Target listings,https://humblebrands.com/products/mountain-lavender-natural-deodorant
+PCF001,rebrand,Everyone,Household,,Everyone Hand Soap Pacific Eucalyptus is EO Products' brand,https://www.eoproducts.com/products/everyone-pacific-eucalyptus-hand-soap
+PCF032,rebrand,Everyone,Household,,Everyone Pacific Eucalyptus 3in1 Soap is EO Products' brand,https://www.eoproducts.com/products/pacific-eucalyptus-3in1-soap
+PCF002,rebrand+upc,Every Man Jack,Household,878639013667,Every Man Jack Cold Plunge Pacific Dive 5oz bar soap; check-digit valid; two retail listings agree,https://www.herbspro.com/products/pacific-dive-bar-soap-288086
+PCF025,rebrand,Emerald Cove,Grocery,,Emerald Cove is Great Eastern Sun's seaweed brand,https://great-eastern-sun.com/collections/emerald-cove
+PCF029,rebrand,Emerald Cove,Grocery,,Emerald Cove Pacific Kombu,see PCF025
+PCF030,rebrand,Emerald Cove,Grocery,,Emerald Cove Pacific Wakame,see PCF025
+PCF056,rebrand+upc,Talenti,Frozen Desserts,186852000372,Talenti Pacific Coast Pistachio pint; UPC in Talenti's own URL,https://www.talentigelato.com/us/en/p/pacific-coast-pistachio-gelato.html
+PCF019,rebrand,Ocean's Halo,Grocery,,Ocean's Halo Organic Pacific Wakame is its own brand,https://shop.oceanshalo.com/products/organic-pacific-wakame-2-pack
+PCF022,rebrand,Ocean's Halo,Grocery,,Ocean's Halo Organic Pacific Kombu is its own brand,https://shop.oceanshalo.com/products/organic-pacific-kombu-2-pack
+TGC006,rebrand,MadeGood,Snacks,,MadeGood Vanilla Crispy Squares is MadeGood's product,https://www.madegoodfoods.com/products/vanilla-crispy-squares
+NFR002,upc,,,043182008549,OFF exact match,OFF 043182008549
+NFR005,upc,,,713556000232,OFF exact match (creamer decoy rejected),OFF 713556000232
+NFR008,upc,,,043182008341,OFF brand+name match,OFF 043182008341
+NFR009,upc,,,043182008525,OFF strong match,OFF 043182008525
+NFR016,upc,,,043182008365,OFF name-explicit match,OFF 043182008365
+PCF025,upc,,,023547916313,OFF: brand Emerald Cove + 'Pacific arame',OFF 023547916313
+AHM007,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM008,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM009,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM010,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM011,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM012,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM013,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM014,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM015,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM016,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM017,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM018,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM019,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM020,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM021,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM022,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM023,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM024,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM025,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM026,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM027,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM028,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM029,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM030,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM031,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+AHM032,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BTN025,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BTN028,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BTN032,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BTN034,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BTN037,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BTN039,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BTN041,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BTN042,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+KET050,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+W272,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+W342,blank_upc,,,,fabricated placeholder barcode - unit UPC unknown,placeholder range 4259xxxxxxxx
+BRM083,upc,,,039978019028,upcitemdb: Bob's Better Bar PB Jelly & Oats 1.76oz,verified 039978019028
+BRM092,upc,,,039978179029,OFF score 1.0: PB Honey & Oats Bob's Bar,verified 039978179029
+BRM097,upc,,,039978099020,6 retail listings: 1.76oz single bar,verified 039978099020
+BRM102,upc,,,039978059024,3 listings: PB Coconut & Oats 1.76oz,verified 039978059024
+PCF001,upc,,,5101411120112,OFF 0.86: Everyone Hand Soap Pacific Eucalyptus (EAN-13),verified 5101411120112
+PAT002,upc,,,810981022355,OFF 0.47 name-contains: sardines/beans/corn&salsa,verified 810981022355
+PAT010,upc,,,810981021891,OFF 0.71 exact: Lemon Olive Spanish White Anchovies,verified 810981021891
+PAT013,upc,,,810981021136,OFF 0.60: Smoked Mussels (moderate),verified 810981021136
+KET050,upc,,,708163118531,Boulder Canyon Olive Oil Kettle Chips Classic Sea Salt (base SKU); Sprouts/Vitacost/allergeninside agree,retail-verified 708163118531
+PCF032,upc,,,636874231327,Everyone 3-in-1 Pacific Eucalyptus 32oz; Harmons + PureModernLiving agree,retail-verified 636874231327
+HUM007,upc,,,858514006014,Humble Brands Mountain Lavender original 2.5oz; iHerb/MyOTCStore/VitaNet agree,retail-verified 858514006014
+NFR001,upc,,,043182008563,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 043182008563
+NFR004,upc,,,043182008570,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 043182008570
+NFR007,upc,,,043182008945,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 043182008945
+NFR011,upc,,,043182008921,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 043182008921
+NFR014,upc,,,043182008686,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 043182008686
+NFR015,upc,,,043182008693,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 043182008693
+NFR017,upc,,,043182008518,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 043182008518
+NFR018,upc,,,043182008914,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 043182008914
+PCF029,upc,,,023547300211,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 023547300211
+PCF030,upc,,,023547300013,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 023547300013
+BRM118,upc,,,039978039026,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 039978039026
+PAT001,upc,,,810981022379,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 810981022379
+PAT003,upc,,,810981022294,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 810981022294
+PAT005,upc,,,810981022126,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 810981022126
+PAT006,upc,,,810981022119,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 810981022119
+PAT009,upc,,,810981021907,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 810981021907
+PAT012,upc,,,810981021150,"provisions.coop Shopify barcode, SKU==UNFI number",citymarket.provisions.coop UNFI record 810981021150
+BTN028,upc,,,819898015252,provisions.coop vendor+title match: Garlic And Herb Mini Crackers,citymarket.provisions.coop 819898015252
+BTN041,upc,,,819898015269,provisions.coop vendor+title match: Sour Cream Onion Mini Crackers,citymarket.provisions.coop 819898015269
+BTN042,upc,,,081989801314,Back to Nature Whole Cashews 9oz; Kroger-family listings,kroger.com 0081989801315
+FD243,remove,,,,verified same-product duplicate (dedupe round 2),manual review of sitemap pairs
+FD194,remove,,,,verified same-product duplicate (dedupe round 2),manual review of sitemap pairs
+FD113,remove,,,,verified same-product duplicate (dedupe round 2),manual review of sitemap pairs
+FD122,remove,,,,verified same-product duplicate (dedupe round 2),manual review of sitemap pairs
+FD161,remove,,,,verified same-product duplicate (dedupe round 2),manual review of sitemap pairs
+FD107,remove,,,,verified same-product duplicate (dedupe round 2),manual review of sitemap pairs
+FD109,remove,,,,verified same-product duplicate (dedupe round 2),manual review of sitemap pairs
+FD66,upc,,,042563600655,"mini twist, not skinny stick — sitemap slug",fielddayproducts.com
+FD267,remove,,,,same product as FD56,verified pair
+FD305,remove,,,,"same product as FD66 (Organic Mini Twist Pretzels)","cross-family dedupe"
