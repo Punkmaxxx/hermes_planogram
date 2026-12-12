@@ -176,9 +176,10 @@ derived from Walmart/Amazon listings, brand websites, and industry knowledge.
 - **`tools/README.md`** — Comprehensive documentation of all data sources.
 
 **Sprite campaign:**
-- 58 real sprites fetched from Open Food Facts
-- 136 placeholder sprites generated for remaining products
-- **1,949/1,949 products have sprites** (1,813 real + 136 placeholders)
+- **358 real sprites fetched** from Open Food Facts across all brands
+- **20 branded placeholders** with brand colors and format icons for products
+  not found on OFF (shampoo, detergent, specialty items)
+- **1,929/1,949 products have real sprites** (20 branded placeholders, 3 Gap excluded)
 - 55 orphan sprites pruned
 
 **Gates:** 116 tests, ruff clean, mypy clean.
@@ -347,7 +348,7 @@ Error codes: `NOT_FOUND` (404), `VALIDATION_FAILED` (422), `validation_error` (4
 - **34 products** have no barcode — in `data/lookup_queue.csv`
 - **998 products** carry an 8-digit EAN-8 (store-internal codes, not zero-padded)
 - **0 bad check digits**, **0 UPC duplicates** (audited)
-- **1,949/1,949 products have sprites** (1,813 real + 136 placeholders).
+- **1,949/1,949 products have sprites** (1,929 real + 20 branded placeholders).
   3 Gap spacers intentionally excluded (render as hatched rectangles).
   Served manifest reconciled to `files ∩ catalogue`.
 - **1,949/1,949 non-Gap products have brand-standard dimensions** (`verified = 1`).

@@ -133,8 +133,8 @@ there are deliberate and should not be silently reversed.
 - **Walmart API integration.** `tools/fetch_walmart_dims.py` uses ReefAPI
   (free tier, 800 credits remaining). API key in environment: `REEFAPI_KEY`.
   Returns `Assembled Product Dimensions (L x W x H)` in inches and weights in lbs.
-- **Sprite campaign complete.** 1,949/1,949 products have sprites (1,813 real,
-  136 placeholders). 55 orphans pruned. Manifest rebuilt.
+- **Sprite campaign complete.** 1,949/1,949 products have sprites (1,929 real,
+  20 branded placeholders). 358 sprites fetched from OFF, 55 orphans pruned.
 - **Dimension-fetching tools committed.** See `tools/README.md` for full docs.
 
 ### Medium priority
