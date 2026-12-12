@@ -164,6 +164,11 @@ def create_shelf(fixture_id: int, body: ShelfIn, db: Session = Depends(db_dep)) 
         raise TooTall(
             f"elevation {inch(body.elevation_mm)} outside height {inch(fixture.height_mm)}"
         )
+    for sh in shelves_of(db, fixture_id):
+        if sh.elevation_mm == body.elevation_mm:
+            raise ValidationFailure(
+                f"shelf at {inch(body.elevation_mm)} already exists"
+            )
     shelf = Shelf(fixture_id=fixture_id, **body.model_dump())
     db.add(shelf)
     _invalidate(fixture, db)
@@ -189,6 +194,12 @@ def patch_shelf(
         raise TooTall(
             f"elevation {inch(elevation)} outside height {inch(fixture.height_mm)}"
         )
+    if elevation != shelf.elevation_mm:
+        for sh in shelves_of(db, shelf.fixture_id):
+            if sh.id != shelf.id and sh.elevation_mm == elevation:
+                raise ValidationFailure(
+                    f"shelf at {inch(elevation)} already exists"
+                )
     for key, value in data.items():
         setattr(shelf, key, value)
     _invalidate(fixture, db)
