@@ -1,65 +1,290 @@
 brand,format,width_mm,height_mm,depth_mm,weight_g,notes
-Back to Nature,boxCracker,135,187,64,170,Original Stoneground Wheat Crackers 5oz box (Target shipping 2.25x5.375x7.375in)
-Back to Nature,boxCookie,173,190,64,340,Classic Creme Cookies 12oz box (UPC 819898011032: 7.5x6.8x2.5in)
-Back to Nature,boxCookie,135,187,57,213,Chocolate Chunk Cookies 7.5oz box (Amazon: 7.38x5.38x2.5in)
-Back to Nature,bagChip5,170,220,55,142,Snack bags - standard chip bag size
-Back to Nature,bagChip8,200,260,70,227,Family size chip bag
-Annie's,box6,155,195,45,170,Standard mac & cheese 6oz box
-Annie's,boxCracker,140,200,55,170,Bunny crackers and snack boxes
+Angie's,bagPop3,160,220,55,85,Popcorn bag
+Annie's,bag10,210,285,75,310,Snack bag 10oz
+Annie's,bag12,225,300,78,370,Snack bag 12oz
+Annie's,bag7,190,260,70,230,Snack bags 7oz
+Annie's,bag8,200,270,70,260,Snack bag 8oz
+Annie's,bag9,205,275,72,285,Snack bag 9oz
+Annie's,bagChip12,230,300,80,340,Family size snack bag
 Annie's,bagChip5,170,220,55,142,Snack bags
 Annie's,bagChip8,200,260,70,227,Family size snack bags
+Annie's,bagPop3,160,220,55,85,Popcorn bag 3oz
+Annie's,bottle12,62,200,62,380,Bottle 12oz
+Annie's,bottle17,66,230,66,520,Bottle 17oz
+Annie's,bottle24,70,255,70,720,Bottle 24oz
+Annie's,bottle5,55,150,55,185,Bottle 5oz
+Annie's,bottle8,58,175,58,260,Bottle 8oz
+Annie's,box14,180,240,62,440,Box 14oz
+Annie's,box16,190,255,65,500,Box 16oz
+Annie's,box6,155,195,45,170,Standard mac & cheese 6oz box
+Annie's,boxCookie,160,200,55,200,Cookie box
+Annie's,boxCracker,140,200,55,170,Bunny crackers and snack boxes
 Annie's,cereal10,185,255,65,320,Cereal boxes
-Annie's,bag7,190,260,70,230,Snack bags 7oz
+Annie's,cereal12,195,265,70,380,Cereal box 12oz
+Annie's,cartonSoup,95,160,95,400,Soup box
+Amy's,can15,75,110,75,425,Soup can 15oz
+Amy's,cartonSoup,95,160,95,400,Soup can (standard can size)
 Amy's,fbox10,180,130,50,320,Standard frozen entree 10oz box
 Amy's,fbox12,195,140,52,380,Standard frozen entree 12oz box
 Amy's,fbox14,205,150,54,440,Standard frozen meal 14oz box
-Amy's,cartonSoup,95,160,95,400,Soup can (standard can size)
-Amy's,can15,75,110,75,425,Soup can 15oz
-Field Day,can15,75,110,75,425,Standard 15oz can (verified via brand website)
-Field Day,bottle17,66,230,66,520,Standard bottle 17oz
-Field Day,bottle24,70,255,70,720,Standard bottle 24oz
-Field Day,boxCracker,140,200,55,170,Cracker box
-Field Day,box16,190,255,65,500,Pasta box 16oz
-Field Day,cartonSoup,95,160,95,400,Soup box
-Field Day,bag16,245,320,85,480,Bagged product 16oz
-Field Day,jar13,80,125,80,400,Jar 13oz
-La Croix,can12std,66,115,66,355,Standard 12oz can
-La Croix,soda12,65,125,65,400,Soda can 12oz
-Liquid Death,bottle12,62,200,62,380,Standard 12oz can (tall boy)
-Liquid Death,bottle17,66,230,66,520,Tall can 16.9oz
-Lesser Evil,bagChip5,170,220,55,142,Kettle chip bag 5oz
-Lesser Evil,bagChip8,200,260,70,227,Family size chip bag
-Bob's Red Mill,bag24,235,310,82,700,Standard flour bag 24oz
+Amy's,fbox16,215,160,55,500,Frozen meal 16oz box
+Amy's,fbox8,165,120,50,270,Frozen entree 8oz box
+Arrowhead Mills,bag16,245,320,85,480,Grain bag 16oz
+Arrowhead Mills,bag32,245,325,88,930,Grain bag 32oz
+Arrowhead Mills,bagChip8,200,260,70,227,Grain bag
+Arrowhead Mills,bottle32,75,290,75,950,Bottle 32oz
+Arrowhead Mills,box14,180,240,62,440,Box 14oz
+Arrowhead Mills,box16,190,255,65,500,Box 16oz
+Arrowhead Mills,box20,200,270,70,620,Box 20oz
+Arrowhead Mills,cereal14,200,275,72,440,Cereal box 14oz
+Back to Nature,bagChip5,170,220,55,142,Snack bags - standard chip bag size
+Back to Nature,bagChip8,200,260,70,227,Family size chip bag
+Back to Nature,boxCookie,135,187,57,213,Chocolate Chunk Cookies 7.5oz box
+Back to Nature,boxCookie,173,190,64,340,Classic Creme Cookies 12oz box
+Back to Nature,boxCracker,135,187,64,170,Original Stoneground Wheat Crackers 5oz box
+Back to Nature,cartonSoup,95,160,95,400,Soup box
+Back to Nature,cereal10,185,255,65,320,Cereal box 10oz
+Barnana,bagChip5,170,220,55,142,Plantain chip bag
 Bob's Red Mill,bag16,245,320,85,480,Small flour bag 16oz
+Bob's Red Mill,bag24,235,310,82,700,Standard flour bag 24oz
 Bob's Red Mill,bag32,245,325,88,930,Large flour bag 32oz
+Bob's Red Mill,bagChip8,200,260,70,227,Small grain bag
+Bob's Red Mill,bagPop3,160,220,55,85,Popcorn bag
+Bob's Red Mill,box12,170,225,58,380,Box 12oz
+Bob's Red Mill,box14,180,240,62,440,Box 14oz
+Bob's Red Mill,box16,190,255,65,500,Box 16oz
+Bob's Red Mill,box20,200,270,70,620,Box 20oz
+Bob's Red Mill,cartonSoup,95,160,95,400,Soup box
+Bob's Red Mill,cereal15,205,280,74,470,Cereal box 15oz
+Bob's Red Mill,flour2,120,240,70,960,Flour bag 2lb
+Bob's Red Mill,flour5,150,300,90,2350,Flour bag 5lb
+Bob's Red Mill,jar4,60,85,60,145,Jar 4oz
+Bob's Red Mill,jar8,70,105,70,255,Jar 8oz
+Bob's Red Mill,pouch10,150,205,62,320,Pouch 10oz
+Bob's Red Mill,pouch12,155,215,65,370,Pouch 12oz
+Bob's Red Mill,pouch8,140,195,60,260,Pouch 8oz
+Bob's Red Mill,spice,45,100,45,75,Spice jar
+Boom Chicka Pop,bagChip5,170,220,55,142,Kettle corn bag
+Boom Chicka Pop,bagPop3,160,220,55,85,Standard popcorn bag
+Boom Chicka Pop,fbag8,175,220,48,260,Frozen bag
+Boulder Canyon,bag20,260,340,90,590,Family size bag
+Boulder Canyon,bagChip12,230,300,80,340,Party size bag
+Boulder Canyon,bagChip5,170,220,55,142,Standard chip bag
+Boulder Canyon,bagPop3,160,220,55,85,Popcorn bag
+Cape Cod,bagChip12,230,300,80,340,Party size chip bag
+Cape Cod,bagChip5,170,220,55,142,Standard chip bag
+Cascadian Farm,bagChip12,230,300,80,340,Snack bag
+Cascadian Farm,bagFrozen,150,200,45,280,Frozen vegetable bag
+Cascadian Farm,cereal10,185,255,65,320,Cereal box 10oz
+Cascadian Farm,cereal12,195,265,70,380,Cereal box 12oz
+Cascadian Farm,cereal14,200,275,72,440,Cereal box 14oz
+Cascadian Farm,fbag12,190,240,52,380,Frozen bag 12oz
+Cascadian Farm,fbag16,200,250,55,490,Frozen bag 16oz
+Cascadian Farm,fbag24,210,260,60,720,Frozen bag 24oz
+Cascadian Farm,fbag32,225,275,65,950,Frozen bag 32oz
+Cascadian Farm,fbag8,175,220,48,260,Frozen bag 8oz
 Cascadian Farm,fveg10,160,210,50,320,Frozen vegetable 10oz
 Cascadian Farm,fveg12,170,220,52,380,Frozen vegetable 12oz
 Cascadian Farm,fveg16,185,235,55,490,Frozen vegetable 16oz
-Pacific Foods,cartonSoup,95,160,95,400,Standard soup box
-Pacific Foods,can15,75,110,75,425,Soup can 15oz
-Woodstock,bag16,245,320,85,480,Bagged product 16oz
-Woodstock,bag32,245,325,88,930,Bagged product 32oz
-Woodstock,can15,75,110,75,425,Canned product 15oz
-Woodstock,jar16,85,130,85,560,Jar 16oz
+Cascadian Farm,pouch6,130,180,55,200,Pouch 6oz
+Cascadian Farm,pouch8,140,195,60,260,Pouch 8oz
+Emerald Cove,cartonSoup,95,160,95,400,Seaweed package
+Every Man Jack,cartonSoup,95,160,95,400,Bar soap box
+Everyone,cartonSoup,95,160,95,400,Soap bottle
+Field Day,bag16,245,320,85,480,Bagged product 16oz
+Field Day,bag24,235,310,82,700,Bagged product 24oz
+Field Day,bag32,245,325,88,930,Bagged product 32oz
+Field Day,bag9,205,275,72,285,Bag 9oz
+Field Day,bagChip12,230,300,80,340,Chip bag party size
+Field Day,bagChip5,170,220,55,142,Chip bag snack size
+Field Day,bagChip8,200,260,70,227,Chip bag family size
+Field Day,bagPop3,160,220,55,85,Popcorn bag
+Field Day,bottle12,62,200,62,380,Bottle 12oz
+Field Day,bottle17,66,230,66,520,Standard bottle 17oz
+Field Day,bottle2,38,105,38,65,Bottle 2oz
+Field Day,bottle24,70,255,70,720,Standard bottle 24oz
+Field Day,bottle32,75,290,75,950,Bottle 32oz
+Field Day,bottle5,55,150,55,185,Bottle 5oz
+Field Day,bottle64,95,330,95,1850,Bottle 64oz
+Field Day,bottle8,58,175,58,260,Bottle 8oz
+Field Day,box14,180,240,62,440,Box 14oz
+Field Day,box16,190,255,65,500,Pasta box 16oz
+Field Day,box6,140,180,45,200,Small box 6oz
+Field Day,box8,150,195,50,260,Box 8oz
+Field Day,boxCookie,160,200,55,200,Cookie box
+Field Day,boxCracker,140,200,55,170,Cracker box
+Field Day,can12slim,58,123,58,355,Slim can 12oz
+Field Day,can12std,66,115,66,355,Standard can 12oz
+Field Day,can15,75,110,75,425,Standard 15oz can (verified via brand website)
+Field Day,can28,88,125,88,830,Can 28oz
+Field Day,can5,85,45,85,170,Small can 5oz
+Field Day,can66,110,60,110,1879,Large can 66oz
+Field Day,cartonSoup,95,160,95,400,Soup box
+Field Day,cereal10,185,255,65,320,Cereal box 10oz
+Field Day,cereal12,195,265,70,380,Cereal box 12oz
+Field Day,cereal15,205,280,74,470,Cereal box 15oz
+Field Day,crumb15,150,210,65,470,Bread crumb box 15oz
+Field Day,crumb8,130,190,60,260,Bread crumb box 8oz
+Field Day,cup4,200,110,60,480,Cup 4oz
+Field Day,fbox12,195,140,52,380,Frozen box 12oz
+Field Day,fbox16,215,160,55,500,Frozen box 16oz
+Field Day,fbag32,225,275,65,950,Frozen bag 32oz
+Field Day,flour5,150,300,90,2350,Flour bag 5lb
+Field Day,fveg16,185,235,55,490,Frozen vegetable 16oz
+Field Day,fveg24,210,260,60,720,Frozen vegetable 24oz
+Field Day,foil,330,45,45,340,Foil roll
+Field Day,jar13,80,125,80,400,Jar 13oz
+Field Day,jar16,85,130,85,560,Jar 16oz
+Field Day,jar24,92,145,92,780,Jar 24oz
+Field Day,jar4,60,85,60,145,Jar 4oz
+Field Day,jar8,70,105,70,255,Jar 8oz
+Field Day,jug100,165,285,115,3100,Water jug 100oz
+Field Day,napkin,120,220,60,300,Napkin pack
+Field Day,pouch10,150,205,62,320,Pouch 10oz
+Field Day,pouch12,155,215,65,370,Pouch 12oz
+Field Day,pouch4,120,170,50,145,Pouch 4oz
+Field Day,pouch6,130,180,55,200,Pouch 6oz
+Field Day,pouch8,140,195,60,260,Pouch 8oz
+Field Day,pt1,130,280,130,290,Pint container
+Field Day,spice,45,100,45,75,Spice jar
+Field Day,tp4,200,300,120,760,Toilet paper 4pk
+Field Day,water33,85,300,85,1080,Water bottle 33oz
+Field Day,wipeStack,190,115,65,240,Wipes canister
+Flackers,boxCracker,140,200,55,170,Flax cracker box
+Good Health,bagChip5,170,220,55,142,Chip bag
+Humble Brands,bagPop3,160,220,55,85,Popcorn bag
+Humble Chips,bagChip5,170,220,55,142,Chip bag
+Humble Chips,boxCracker,140,200,55,170,Cracker box
+Jackson's,bagChip5,170,220,55,142,Chip bag
+Kettle & Fire,cartonSoup,95,160,95,400,Bone broth box
+Kettle Chips,bagChip12,230,300,80,340,Party size chip bag
+Kettle Chips,bagChip5,170,220,55,142,Standard chip bag
+Kettle Chips,bagChip8,200,260,70,227,Family size chip bag
+Kettle Chips,bagPop3,160,220,55,85,Popcorn bag
+King Arthur,bag16,245,320,85,480,Small flour bag
 King Arthur,bag24,235,310,82,700,Standard flour bag
 King Arthur,bag32,245,325,88,930,Large flour bag
-King Arthur,flour5,150,300,90,2350,5lb flour bag
+King Arthur,bagChip8,200,260,70,227,Grain bag
+King Arthur,box14,180,240,62,440,Box 14oz
+King Arthur,box16,190,255,65,500,Box 16oz
+King Arthur,box20,200,270,70,620,Box 20oz
 King Arthur,flour10,210,360,120,4536,10lb flour bag
-Simple Mills,boxCracker,140,200,55,170,Standard cracker box
-Simple Mills,bagChip5,170,220,55,142,Chip bag
-Simple Mills,boxCookie,160,200,55,200,Cookie box
-Patagonia Provisions,bagChip5,170,220,55,142,Snack bag
-Patagonia Provisions,can15,75,110,75,425,Canned product
-Patagonia Provisions,cartonSoup,95,160,95,400,Soup box
-Boulder Canyon,bagChip5,170,220,55,142,Standard chip bag
-Boulder Canyon,bag20,260,340,90,590,Family size bag
-Waterloo,can12std,66,115,66,355,Standard 12oz sparkling water can
-Native Forest,can15,75,110,75,425,Canned product
-Native Forest,cartonSoup,95,160,95,400,Coconut milk box
-Boom Chicka Pop,bagPop3,160,220,55,85,Standard popcorn bag
+King Arthur,flour2,120,240,70,960,2lb flour bag
+King Arthur,flour5,150,300,90,2350,5lb flour bag
+La Croix,bottle12,62,200,62,380,Tall can 12oz
+La Croix,can12std,66,115,66,355,Standard 12oz can
+La Croix,soda12,65,125,65,400,Soda can 12oz
+Late July,bag20,260,340,90,590,Bulk chip bag
+Late July,bagChip12,230,300,80,340,Family size tortilla chip bag
+Late July,bagChip5,170,220,55,142,Snack size chip bag
+Late July,bagChip8,200,260,70,227,Standard chip bag
+Late July,bagPop3,160,220,55,85,Popcorn bag
+Late July,jar24,92,145,92,780,Jar 24oz
+Late July,pouch10,150,205,62,320,Pouch 10oz
+Lesser Evil,bagChip5,170,220,55,142,Kettle chip bag 5oz
+Lesser Evil,bagChip8,200,260,70,227,Family size chip bag
+Liquid Death,bottle12,62,200,62,380,Standard 12oz can (tall boy)
+Liquid Death,bottle17,66,230,66,520,Tall can 16.9oz
+Liquid Death,can12std,66,115,66,355,Standard 12oz can
+Liquid Death,can16,66,123,66,473,Tall can 16oz
+Liquid Death,soda12,65,125,65,400,Soda can 12oz
+MadeGood,bagChip5,170,220,55,142,Snack bag
+Mi Nina,bagChip12,230,300,80,340,Party size chip bag
 Mi Nina,bagChip5,170,220,55,142,Tortilla chip bag
+Mi Nina,jar13,80,125,80,400,Salsa jar 13oz
+Mi Nina,jar8,70,105,70,255,Salsa jar 8oz
+Mina,bottle12,62,200,62,380,Bottle 12oz
+Mina,bottle17,66,230,66,520,Bottle 17oz
+Mina,bottle5,55,150,55,185,Bottle 5oz
+Mina,bottle8,58,175,58,260,Bottle 8oz
+Mina,cartonSoup,95,160,95,400,Soup box
+Mina,jar13,80,125,80,400,Jar 13oz
+Mina,jar4,60,85,60,145,Jar 4oz
+Mina,jar8,70,105,70,255,Jar 8oz
+Native Forest,can110,157,178,157,3118,Large can
+Native Forest,can12std,66,115,66,355,Standard can 12oz
+Native Forest,can15,75,110,75,425,Canned product
+Native Forest,can5,85,45,85,170,Small can 5oz
+Native Forest,cartonSoup,95,160,95,400,Coconut milk box
+Nixie,bottle12,62,200,62,380,Sparkling water can 12oz
+Nixie,can12std,66,115,66,355,Standard 12oz can
+Ocean's Halo,cartonSoup,95,160,95,400,Seaweed package
+Pacific Foods,bag32,245,325,88,930,Bag 32oz
+Pacific Foods,bottle32,75,290,75,950,Bottle 32oz
+Pacific Foods,can15,75,110,75,425,Soup can 15oz
+Pacific Foods,cartonSoup,95,160,95,400,Standard soup box
+Patagonia Provisions,bagChip5,170,220,55,142,Snack bag
+Patagonia Provisions,can12std,66,115,66,355,Standard can 12oz
+Patagonia Provisions,can15,75,110,75,425,Canned product
+Patagonia Provisions,can28,88,125,88,830,Can 28oz
+Patagonia Provisions,cartonSoup,95,160,95,400,Soup box
+Patagonia Provisions,pouch12,155,215,65,370,Pouch 12oz
+Patagonia Provisions,pouch4,120,170,50,145,Pouch 4oz
+Popcorners,bagChip5,170,220,55,142,Popcorn chip bag
+Rao's,bottle12,62,200,62,380,Bottle 12oz
+Rao's,bottle17,66,230,66,520,Bottle 17oz
+Rao's,bottle24,70,255,70,720,Bottle 24oz
+Rao's,bottle32,75,290,75,950,Bottle 32oz
+Rao's,box16,190,255,65,500,Box 16oz
+Rao's,cartonSoup,95,160,95,400,Soup box
+Rao's,fbox16,215,160,55,500,Frozen box 16oz
 Rao's,jar16,85,130,85,560,Pasta sauce jar 16oz
 Rao's,jar24,92,145,92,780,Pasta sauce jar 24oz
 Rao's,jar32,98,165,98,1030,Pasta sauce jar 32oz
-Flackers,boxCracker,140,200,55,170,Flax cracker box
+Rao's,jar8,70,105,70,255,Jar 8oz
+Siete,bagChip5,170,220,55,142,Potato chip bag
+Simple Mills,bagChip5,170,220,55,142,Chip bag
+Simple Mills,boxCookie,160,200,55,200,Cookie box
+Simple Mills,boxCracker,140,200,55,170,Standard cracker box
+SkinnyPop,bagChip5,170,220,55,142,Popcorn bag
+Tate's Bake Shop,boxCookie,160,200,55,200,Cookie box 10oz
 The Good Crisp Company,bagChip5,170,220,55,142,Chip bag
+The Good Crisp Company,bagPop3,160,220,55,85,Popcorn bag
+Uglies,bagChip5,170,220,55,142,Kettle chip bag
+Waterloo,bottle12,62,200,62,380,Sparkling water can 12oz
+Waterloo,can12std,66,115,66,355,Standard 12oz sparkling water can
+Woodstock,bag10,210,285,75,310,Bag 10oz
+Woodstock,bag12,225,300,78,370,Bag 12oz
+Woodstock,bag16,245,320,85,480,Bagged product 16oz
+Woodstock,bag20,260,340,90,590,Bag 20oz
+Woodstock,bag24,235,310,82,700,Bag 24oz
+Woodstock,bag32,245,325,88,930,Bagged product 32oz
+Woodstock,bag7,190,260,70,230,Bag 7oz
+Woodstock,bag8,200,270,70,260,Bag 8oz
+Woodstock,bag9,205,275,72,285,Bag 9oz
+Woodstock,bagBulk7,200,300,90,3175,Bulk bag 7lb
+Woodstock,bagChip12,230,300,80,340,Chip bag party size
+Woodstock,bagChip5,170,220,55,142,Chip bag
+Woodstock,bagChip8,200,260,70,227,Chip bag family size
+Woodstock,bagFlour,130,200,70,900,Flour bag
+Woodstock,bagPop3,160,220,55,85,Popcorn bag
+Woodstock,bottle12,62,200,62,380,Bottle 12oz
+Woodstock,bottle17,66,230,66,520,Bottle 17oz
+Woodstock,bottle32,75,290,75,950,Bottle 32oz
+Woodstock,bottle5,55,150,55,185,Bottle 5oz
+Woodstock,bottle64,95,330,95,1850,Bottle 64oz
+Woodstock,bottle8,58,175,58,260,Bottle 8oz
+Woodstock,can110,157,178,157,3118,Large can 110oz
+Woodstock,can15,75,110,75,425,Canned product 15oz
+Woodstock,can66,110,60,110,1879,Large can 66oz
+Woodstock,cartonSoup,95,160,95,400,Soup box
+Woodstock,charcoal,330,600,140,4000,Charcoal bag
+Woodstock,fbag12,190,240,52,380,Frozen bag 12oz
+Woodstock,fbag32,225,275,65,950,Frozen bag 32oz
+Woodstock,fbag8,175,220,48,260,Frozen bag 8oz
+Woodstock,fbox16,215,160,55,500,Frozen box 16oz
+Woodstock,flour2,120,240,70,960,Flour bag 2lb
+Woodstock,flour5,150,300,90,2350,Flour bag 5lb
+Woodstock,fveg10,160,210,50,320,Frozen vegetable 10oz
+Woodstock,fveg12,170,220,52,380,Frozen vegetable 12oz
+Woodstock,fveg16,185,235,55,490,Frozen vegetable 16oz
+Woodstock,jar16,85,130,85,560,Jar 16oz
+Woodstock,jar24,92,145,92,780,Jar 24oz
+Woodstock,jar32,98,165,98,1030,Jar 32oz
+Woodstock,jar4,60,85,60,145,Jar 4oz
+Woodstock,jar8,70,105,70,255,Jar 8oz
+Woodstock,pouch10,150,205,62,320,Pouch 10oz
+Woodstock,pouch4,120,170,50,145,Pouch 4oz
+Woodstock,pouch6,130,180,55,200,Pouch 6oz
+Woodstock,pouch8,140,195,60,260,Pouch 8oz
+Woodstock,spice,45,100,45,75,Spice jar
