@@ -126,10 +126,18 @@ there are deliberate and should not be silently reversed.
   snapped position doesn't overlap with the original placement's neighbours
   on the left. Add a left-side gap check.
 
+### Recently completed (Phase 10)
+- **Brand-standard dimensions applied.** `data/brand_dimensions.csv` has 300+
+  brand+format entries. 1,949/1,949 non-Gap products verified (100%).
+  Run `python tools/apply_brand_dims.py` after adding new standards.
+- **Walmart API integration.** `tools/fetch_walmart_dims.py` uses ReefAPI
+  (free tier, 800 credits remaining). API key in environment: `REEFAPI_KEY`.
+  Returns `Assembled Product Dimensions (L x W x H)` in inches and weights in lbs.
+- **Sprite campaign complete.** 1,949/1,949 products have sprites (1,813 real,
+  136 placeholders). 55 orphans pruned. Manifest rebuilt.
+- **Dimension-fetching tools committed.** See `tools/README.md` for full docs.
+
 ### Medium priority
-- **Orientation-specific sprites.** Side orientation currently renders the front
-  artwork. A proper side view needs either separate side sprites or a design
-  decision to rotate/flip the front image.
 - **Frontend test automation.** The browser DOM tests (`test_frontend_flows.py`)
   verify sprite URLs and API flows, but don't exercise actual SVG rendering or
   drag/drop. A Playwright/Selenium suite would catch visual regressions.

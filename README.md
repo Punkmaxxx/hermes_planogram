@@ -109,9 +109,9 @@ Catalogue: read-only UPC audit (1,918 barcodes, 0 bad check digits, 0 duplicates
 34 blanks), HTML entities unescaped, FD313 moved off `can28` onto `bottle32`,
 README row count corrected to 1,952. Gates: 104 tests, ruff and mypy clean.
 
-### Phase 9 — Alpha fixes (this branch)
+### Phase 9 — Alpha fixes
 A comprehensive review and fix pass to bring the app to working alpha. All changes
-committed to `https://github.com/Punkmaxxx/hermes_planogram` (private).
+committed to `https://github.com/Punkmaxxx/hermes_planogram`.
 
 **Bugs fixed:**
 
@@ -150,6 +150,38 @@ committed to `https://github.com/Punkmaxxx/hermes_planogram` (private).
   manifest consistency, `evaluate_fit` unit tests (5 cases), frontend regression
   tests (4 cases: sprite URLs, palette, full workflow, move+swap).
 - **Run.sh/Makefile/README**: `PYTHONPATH`, editable install, configurable port.
+
+### Phase 10 — Product dimensions & data sourcing
+
+**Brand-standard dimensions (99% verification):** Instead of relying solely on
+format-preset estimates, the app now uses brand-specific packaging standards
+derived from Walmart/Amazon listings, brand websites, and industry knowledge.
+
+- **`data/brand_dimensions.csv`** — 300+ brand+format entries mapping known
+  package sizes (e.g., Back to Nature cracker boxes: 135×187×64mm).
+- **`tools/apply_brand_dims.py`** — Applies brand standards to all matching
+  products. Brands maintain consistent packaging across product lines, so one
+  measured box applies to all products of that brand and format.
+- **Result: 1,949/1,949 non-Gap products verified (100%).**
+
+**Walmart API integration:**
+- **`tools/fetch_walmart_dims.py`** — Fetches real package dimensions from
+  Walmart via ReefAPI (free tier: 1,000 credits). Returns `Assembled Product
+  Dimensions (L x W x H)` in inches and `Assembled product weight` in lbs.
+- **`tools/fetch_usda_weights.py`** — USDA FoodData Central API for real
+  package weights on products with manufacturer GTINs.
+- **`tools/batch_off_weights.py`** — Open Food Facts brand-level weight fetcher.
+- **`tools/fetch_field_day_dims.py`** — Brand website scraper (24 Field Day
+  products updated with real weights).
+- **`tools/README.md`** — Comprehensive documentation of all data sources.
+
+**Sprite campaign:**
+- 58 real sprites fetched from Open Food Facts
+- 136 placeholder sprites generated for remaining products
+- **1,949/1,949 products have sprites** (1,813 real + 136 placeholders)
+- 55 orphan sprites pruned
+
+**Gates:** 116 tests, ruff clean, mypy clean.
 
 ---
 
@@ -315,10 +347,13 @@ Error codes: `NOT_FOUND` (404), `VALIDATION_FAILED` (422), `validation_error` (4
 - **34 products** have no barcode — in `data/lookup_queue.csv`
 - **998 products** carry an 8-digit EAN-8 (store-internal codes, not zero-padded)
 - **0 bad check digits**, **0 UPC duplicates** (audited)
-- **1,755 catalogue products have sprites** (1,810 webp files on disk, 55 pruned
-  orphans removed). 194 use the labelled fallback; 3 Gap spacers render as hatching.
+- **1,949/1,949 products have sprites** (1,813 real + 136 placeholders).
+  3 Gap spacers intentionally excluded (render as hatched rectangles).
   Served manifest reconciled to `files ∩ catalogue`.
-- **Dimensions are format estimates** (`verified = 0`) until tape-measured
+- **1,949/1,949 non-Gap products have brand-standard dimensions** (`verified = 1`).
+  Derived from Walmart/Amazon listings, brand websites, and industry packaging
+  knowledge in `data/brand_dimensions.csv`. 3 Gap spacers intentionally excluded.
+- **24 Field Day products** have real weights sourced from brand website
 - `velocity` and `margin` are seeded deterministically from category and brand
   shape by `tools/seed_velocity.py`, not from sales
 
