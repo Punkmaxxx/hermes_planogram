@@ -17,21 +17,30 @@ from .units import depth_used, extent, total_units, units_deep
 PACK = Template("""<!doctype html><meta charset="utf-8">
 <title>{{ fixture.name }} — elevation pack</title>
 <style>
- body{font:11px/1.4 ui-sans-serif,system-ui,sans-serif;color:#111;margin:24px}
- h1{font-size:16px;margin:0 0 2px} .meta{color:#555;font-size:10px;margin-bottom:10px}
- table{width:100%;border-collapse:collapse;font-size:9px;margin-top:10px}
+ @page{size:landscape;margin:12mm}
+ *{box-sizing:border-box}
+ body{font:10px/1.4 ui-sans-serif,system-ui,sans-serif;color:#111;margin:12px}
+ h1{font-size:14px;margin:0 0 2px} .meta{color:#555;font-size:9px;margin-bottom:6px}
+ .fixture{display:flex;gap:6px;flex-wrap:wrap}
+ .elev{break-inside:avoid;margin-bottom:10px;width:100%}
+ .elev-header{display:flex;justify-content:space-between;font-size:9px;color:#444;margin-bottom:1px}
+ .band{position:relative;height:30px;border-bottom:2px solid #333;background:#fafafa}
+ .tile{position:absolute;bottom:0;border:1px solid #555;font-size:6px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff;text-shadow:0 0 2px rgba(0,0,0,.6);white-space:nowrap;padding:0 2px}
+ table{width:100%;border-collapse:collapse;font-size:8px;margin-top:8px}
  th,td{border:1px solid #999;padding:2px 3px;text-align:left} th{background:#eee}
- .elev{margin:14px 0} .band{position:relative;height:26px;border-bottom:2px solid #333}
- .tile{position:absolute;bottom:0;border:1px solid #333;font-size:7px;overflow:hidden}
- .row{display:flex;justify-content:space-between;font-size:9px;color:#444}
+ .scale{display:flex;font-size:7px;color:#888;margin-top:2px;gap:0}
+ .scale div{flex:1;text-align:center;border-left:1px solid #ccc}
+ .scale div:first-child{border-left:none}
+ @media print{body{margin:0}.elev{break-inside:avoid}.meta{color:#666}}
 </style>
 <h1>{{ fixture.name }} — elevation pack</h1>
-<div class="meta">Unverified dimensions · {{ generated }} · {{ placements }} placements · {{ units }} units</div>
-{% for shelf in shelves %}
-<div class="elev"><div class="row"><strong>Shelf {{ shelf.elevation_mm }} mm</strong>
+<div class="meta">{{ fixture.width_mm }}×{{ fixture.height_mm }}mm fixture · {{ generated }} · {{ placements }} placements · {{ units }} units · {{ shelves|length }} shelves</div>
+<div class="fixture">{% for shelf in shelves %}
+<div class="elev"><div class="elev-header"><strong>Shelf {{ shelf.elevation_mm }} mm</strong>
 <span>depth {{ shelf.depth_mm }} mm · load {{ (shelf.load_used_g/1000)|round(1) }}/{{ (shelf.load_g/1000)|round(0) }} kg</span></div>
-<div class="band">{% for p in shelf.rows %}<div class="tile" style="left:{{ p.left }}%;width:{{ p.width }}%;height:{{ p.height }}px;background:{{ p.colour }}">{{ p.label }}</div>{% endfor %}</div></div>
-{% endfor %}
+<div class="band">{% for p in shelf.rows %}<div class="tile" style="left:{{ p.left }}%;width:{{ p.width }}%;height:{{ p.height }}px;background:{{ p.colour }}">{{ p.label }}</div>{% endfor %}</div>
+<div class="scale">{% for i in range(0, 13) %}<div>{{ (fixture.width_mm * i // 12)|round|int }}mm</div>{% endfor %}</div></div>
+{% endfor %}</div>
 <table><thead><tr><th>Elev</th><th>X</th><th>Code</th><th>UPC</th><th>Brand</th><th>Item</th><th>W×H×D</th><th>F</th><th>St</th><th>Deep</th><th>Units</th></tr></thead><tbody>
 {% for r in rows %}<tr><td>{{ r.elevation }}</td><td>{{ r.x }}</td><td>{{ r.code }}</td><td>{{ r.upc }}</td><td>{{ r.brand }}</td><td>{{ r.description }}</td><td>{{ r.dims }}</td><td>{{ r.facings }}</td><td>{{ r.stack }}</td><td>{{ r.deep }}</td><td>{{ r.units }}</td></tr>{% endfor %}
 </tbody></table>""", autoescape=True)
